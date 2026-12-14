@@ -1,3 +1,4 @@
+-c ../requirements.txt
 python-decouple
 Sphinx<=9.2.0
 sphinx-rtd-theme
