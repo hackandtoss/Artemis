@@ -64,7 +64,7 @@ updates:
       interval: "daily"
     open-pull-requests-limit: 10
     allow:
-      - dependency-name: "*"  # Allow all packages from requirements.txt
+      - dependency-type: "direct"
     cooldown:
       default-days: 3
     groups:
